@@ -1,0 +1,16 @@
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.AssemblyInfoInputs.cache
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.AssemblyInfo.cs
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.csproj.CoreCompileInputs.cache
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.exe
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.deps.json
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.runtimeconfig.json
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.runtimeconfig.dev.json
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.dll
+C:\Users\student\Downloads\Society_Visitor\bin\Debug\net11.0\Society_Visitor.pdb
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.dll
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\refint\Society_Visitor.dll
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.pdb
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_Visitor.genruntimeconfig.cache
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\ref\Society_Visitor.dll
+C:\Users\student\Downloads\Society_Visitor\obj\Debug\net11.0\Society_.593D0A53.Up2Date
